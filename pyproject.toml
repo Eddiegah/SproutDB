@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sproutdb"
+version = "0.1.0"
+description = "A database engine built from scratch: page-based storage, a real on-disk B+tree, and a small SQL layer"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[project.scripts]
+sproutdb = "sproutdb.repl:main"
+
+[tool.setuptools.packages.find]
+include = ["sproutdb*"]
